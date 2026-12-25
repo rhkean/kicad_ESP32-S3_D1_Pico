@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "7a004616-8185-41fc-bccb-03da7ea75737")
 	(paper "A4")
+	(title_block
+		(title "ESP32-S3 D1 Pico")
+		(date "2026-12-25")
+		(rev "1.1")
+	)
 	(lib_symbols
 		(symbol "PersonalSchematicSymbolLibrary:ESP32-S3_D1_Pico"
 			(pin_names

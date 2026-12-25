@@ -78,16 +78,21 @@ To force download mode, for example on a blank board or if firmware has stopped 
 - **Antenna:** copper is kept clear on all layers in an area of about 5 x 3 mm, following the manufacturer's layout. The matching network is a 0R link (R411), with two unpopulated positions (C406, C407) for tuning.
 - **3.3 V setting:** 26.1k on the buck's S-CONF pin with VSET left open selects a fixed 3.3 V output.
 - **Reverse polarity:** a Schottky diode (D506) in the mux's ground connection blocks current through the mux if external 5 V is reversed.
+- **Surge protection:** D501-D505 are all the DOWO PESD12VV1BL (LCSC C29779757), a 12 V bidirectional TVS that clamps at 21 V maximum, below the mux's 24 V limit. Order by LCSC number: Nexperia's part of the same name clamps at 38 V.
 - **Few unique parts:** resistor values are limited to 0R, 33R, 470R, 5.1k, 26.1k and 100k to reduce assembly cost.
 
 ## Known issues
 
-- **Reversed external 5 V:** D505 is a unidirectional TVS, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED from lighting. Found by analysis, not bench-tested.
+These affect v1.0, the boards ordered in June 2026. They have no revision marking.
 
-### Planned for the next revision
+- **Reversed external 5 V:** D505 is a unidirectional TVS on these boards, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED from lighting. Found by analysis, not bench-tested. Fixed in v1.1.
 
-- [ ] Replace D505 with a bidirectional TVS
-- [ ] Change the Boot and Reset buttons from side-press to top-press
+### Next revision (v1.1)
+
+Marked `v1.1` on the back, next to the copyright date. Not built yet.
+
+- [x] Replace D505 with a bidirectional TVS, and use the same part for D501-D505
+- [x] Change the Boot and Reset buttons from side-press to top-press (Omron B3U-1000P, same footprint)
 
 ### To verify
 

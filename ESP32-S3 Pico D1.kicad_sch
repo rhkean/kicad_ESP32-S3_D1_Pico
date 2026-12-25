@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "2e11fda6-397f-44e4-8131-fa876b821c34")
 	(paper "A4")
+	(title_block
+		(title "ESP32-S3 D1 Pico")
+		(date "2026-12-25")
+		(rev "1.1")
+	)
 	(lib_symbols
 		(symbol "My Power Management:+V (Local)"
 			(pin_numbers

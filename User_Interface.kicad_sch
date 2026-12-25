@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "d9d9de8d-1ac1-46e0-ac84-3c868b0a212d")
 	(paper "A4")
+	(title_block
+		(title "ESP32-S3 D1 Pico")
+		(date "2026-12-25")
+		(rev "1.1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -5268,7 +5273,7 @@
 				)
 			)
 		)
-		(property "Description" "Side Button, 12V, 0,5A,  3.0x2.5mm, Ultra Small, SPST, SMD"
+		(property "Description" "Top Button, 12V, 50mA, 3.0x2.5mm, Ultra Small, SPST, SMD"
 			(at 91.44 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5290,7 +5295,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "B3U-3000P(M)-B"
+		(property "Manufacturer Part Number" "B3U-1000P"
 			(at 91.44 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -5301,7 +5306,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4364471"
+		(property "LCSC" "C231329"
 			(at 91.44 104.14 90)
 			(hide yes)
 			(show_name yes)
@@ -5312,7 +5317,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3U-3000PM-B/2754806"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C231329.html"
 			(at 91.44 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -5323,7 +5328,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Omron-Electronics/B3U-3000P-B?qs=AO7BQMcsEu4JAdtnbsGArA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 91.44 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -5845,7 +5850,7 @@
 				)
 			)
 		)
-		(property "Description" "Side Button, 12V, 0,5A,  3.0x2.5mm, Ultra Small, SPST, SMD"
+		(property "Description" "Top Button, 12V, 50mA, 3.0x2.5mm, Ultra Small, SPST, SMD"
 			(at 66.04 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5867,7 +5872,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "B3U-3000P(M)-B"
+		(property "Manufacturer Part Number" "B3U-1000P"
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -5878,7 +5883,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4364471"
+		(property "LCSC" "C231329"
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name yes)
@@ -5889,7 +5894,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3U-3000PM-B/2754806"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C231329.html"
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -5900,7 +5905,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Omron-Electronics/B3U-3000P-B?qs=AO7BQMcsEu4JAdtnbsGArA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 66.04 104.14 90)
 			(hide yes)
 			(show_name no)

@@ -8,7 +8,9 @@
 	)
 	(paper "USLetter")
 	(title_block
-		(date "2026-01-12")
+		(title "ESP32-S3 D1 Pico")
+		(date "2026-12-25")
+		(rev "1.1")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -1283,7 +1285,7 @@
 				)
 			)
 		)
-		(property "Description" "Side Button, 12V, 0,5A,  3.0x2.5mm, Ultra Small, SPST, SMD"
+		(property "Description" "Top Button, 12V, 50mA, 3.0x2.5mm, Ultra Small, SPST, SMD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1309,7 +1311,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "B3U-3000P(M)-B"
+		(property "Manufacturer Part Number" "B3U-1000P"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1322,7 +1324,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4364471"
+		(property "LCSC" "C231329"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1335,7 +1337,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3U-3000PM-B/2754806"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C231329.html"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1348,7 +1350,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Omron-Electronics/B3U-3000P-B?qs=AO7BQMcsEu4JAdtnbsGArA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3395,7 +3397,7 @@
 				)
 			)
 		)
-		(property "Description" "Side Button, 12V, 0,5A,  3.0x2.5mm, Ultra Small, SPST, SMD"
+		(property "Description" "Top Button, 12V, 50mA, 3.0x2.5mm, Ultra Small, SPST, SMD"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3421,7 +3423,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "B3U-3000P(M)-B"
+		(property "Manufacturer Part Number" "B3U-1000P"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3434,7 +3436,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4364471"
+		(property "LCSC" "C231329"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3447,7 +3449,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/B3U-3000PM-B/2754806"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C231329.html"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3460,7 +3462,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Omron-Electronics/B3U-3000P-B?qs=AO7BQMcsEu4JAdtnbsGArA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8682,7 +8684,7 @@
 				(justify top mirror)
 			)
 		)
-		(property "Value" "D15V0H1U2LP-7B"
+		(property "Value" "PESD12VV1BL"
 			(at 0 -1.6 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -8695,7 +8697,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/D15V0H1U2LP.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/84cb4b21a70a7a3cc811cecdd174aac8.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8709,7 +8711,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "unidirectional TVS diode"
+		(property "Description" "Bidirectional TVS diode, 12Vrwm, 21Vc max @ 8A, 8pF, DFN1006-2"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8723,7 +8725,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "DOWO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8737,7 +8739,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "D15V0H1U2LP-7B"
+		(property "Manufacturer Part Number" "PESD12VV1BL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8751,7 +8753,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C1973850"
+		(property "LCSC" "C29779757"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8765,7 +8767,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/diodes-incorporated/D15V0H1U2LP-7B/9089765"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C29779757.html"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8779,7 +8781,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Diodes-Incorporated/D15V0H1U2LP-7B?qs=y6ZabgHbY%252ByqgwdrQEA6wA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8882,7 +8884,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(net "/+5V_{EXT}")
-			(pinfunction "K_1")
+			(pinfunction "A1_1")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(solder_paste_margin -0.05)
@@ -8894,7 +8896,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(net "/GND")
-			(pinfunction "A_2")
+			(pinfunction "A2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(solder_paste_margin -0.05)
@@ -8932,7 +8934,7 @@
 				(justify bottom mirror)
 			)
 		)
-		(property "Value" "D15V0H1U2LP-7B"
+		(property "Value" "PESD12VV1BL"
 			(at 0 -1.6 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -8945,7 +8947,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/D15V0H1U2LP.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/84cb4b21a70a7a3cc811cecdd174aac8.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8959,7 +8961,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "unidirectional TVS diode"
+		(property "Description" "Bidirectional TVS diode, 12Vrwm, 21Vc max @ 8A, 8pF, DFN1006-2"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8973,7 +8975,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "DOWO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8987,7 +8989,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "D15V0H1U2LP-7B"
+		(property "Manufacturer Part Number" "PESD12VV1BL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -9001,7 +9003,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C1973850"
+		(property "LCSC" "C29779757"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -9015,7 +9017,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/diodes-incorporated/D15V0H1U2LP-7B/9089765"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C29779757.html"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -9029,7 +9031,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Diodes-Incorporated/D15V0H1U2LP-7B?qs=y6ZabgHbY%252ByqgwdrQEA6wA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -9132,7 +9134,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(net "/ESP32-S3 Pico D1-Main/USB_Power_Interface/+V_{BUS}")
-			(pinfunction "K_1")
+			(pinfunction "A1_1")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(solder_paste_margin -0.05)
@@ -9144,7 +9146,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(net "/GND")
-			(pinfunction "A_2")
+			(pinfunction "A2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(solder_paste_margin -0.05)
@@ -14142,7 +14144,7 @@
 				(justify bottom mirror)
 			)
 		)
-		(property "Value" "D15V0H1U2LP-7B"
+		(property "Value" "PESD12VV1BL"
 			(at 0 -1.6 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -14155,7 +14157,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/D15V0H1U2LP.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/84cb4b21a70a7a3cc811cecdd174aac8.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14169,7 +14171,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "unidirectional TVS diode"
+		(property "Description" "Bidirectional TVS diode, 12Vrwm, 21Vc max @ 8A, 8pF, DFN1006-2"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14183,7 +14185,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "DOWO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14197,7 +14199,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "D15V0H1U2LP-7B"
+		(property "Manufacturer Part Number" "PESD12VV1BL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14211,7 +14213,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C1973850"
+		(property "LCSC" "C29779757"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14225,7 +14227,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/diodes-incorporated/D15V0H1U2LP-7B/9089765"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C29779757.html"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14239,7 +14241,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Diodes-Incorporated/D15V0H1U2LP-7B?qs=y6ZabgHbY%252ByqgwdrQEA6wA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14342,7 +14344,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(net "/ESP32-S3 Pico D1-Main/USB_Power_Interface/+V_{BUS}")
-			(pinfunction "K_1")
+			(pinfunction "A1_1")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(solder_paste_margin -0.05)
@@ -14354,7 +14356,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(net "/GND")
-			(pinfunction "A_2")
+			(pinfunction "A2_2")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(solder_paste_margin -0.05)
@@ -15516,7 +15518,7 @@
 				(justify bottom mirror)
 			)
 		)
-		(property "Value" "SZESD7241N2T5G"
+		(property "Value" "PESD12VV1BL"
 			(at 0 -1.6 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -15529,7 +15531,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd7241-d.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/84cb4b21a70a7a3cc811cecdd174aac8.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15543,7 +15545,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "ESD bidirectional diode, 24Vrwm, X2DFN-2, SOD882"
+		(property "Description" "Bidirectional TVS diode, 12Vrwm, 21Vc max @ 8A, 8pF, DFN1006-2"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15557,7 +15559,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "DOWO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15571,7 +15573,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "SZESD7241N2T5G"
+		(property "Manufacturer Part Number" "PESD12VV1BL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15585,7 +15587,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C604770"
+		(property "LCSC" "C29779757"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15599,7 +15601,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/onsemi/SZESD7241N2T5G/7221019?s=N4IgTCBcDaIMoC0CicAiB2MAWAjAOTABUBWAcRAF0BfIA"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C29779757.html"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15613,7 +15615,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/onsemi/SZESD7241N2T5G?qs=z6PAvqrnkvSq0oMCl81g4Q%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20291,7 +20293,7 @@
 				(justify bottom mirror)
 			)
 		)
-		(property "Value" "SZESD7241N2T5G"
+		(property "Value" "PESD12VV1BL"
 			(at 0 -1.6 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -20304,7 +20306,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd7241-d.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/84cb4b21a70a7a3cc811cecdd174aac8.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20318,7 +20320,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "ESD bidirectional diode, 24Vrwm, X2DFN-2, SOD882"
+		(property "Description" "Bidirectional TVS diode, 12Vrwm, 21Vc max @ 8A, 8pF, DFN1006-2"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20332,7 +20334,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "DOWO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20346,7 +20348,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "SZESD7241N2T5G"
+		(property "Manufacturer Part Number" "PESD12VV1BL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20360,7 +20362,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C604770"
+		(property "LCSC" "C29779757"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20374,7 +20376,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/onsemi/SZESD7241N2T5G/7221019?s=N4IgTCBcDaIMoC0CicAiB2MAWAjAOTABUBWAcRAF0BfIA"
+		(property "Distributor Link 1" "https://www.lcsc.com/product-detail/C29779757.html"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20388,7 +20390,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/onsemi/SZESD7241N2T5G?qs=z6PAvqrnkvSq0oMCl81g4Q%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -22720,6 +22722,18 @@
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(gr_text "v${REVISION}"
+		(at 148.3 107.15 0)
+		(layer "B.SilkS")
+		(uuid "7f0c2b7e-3c55-4d0f-9a41-6b1de2a9c811")
+		(effects
+			(font
+				(size 0.9 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
 		)
 	)
 	(gr_text "©2026"
