@@ -869,7 +869,7 @@
       {
         "filename": "ESP32-S3 Pico D1.kicad_sch",
         "name": "ESP32-S3 Pico D1",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "2e11fda6-397f-44e4-8131-fa876b821c34"
       }
     ],
     "used_designators": "",
@@ -878,7 +878,7 @@
   "sheets": [
     [
       "2e11fda6-397f-44e4-8131-fa876b821c34",
-      "Root"
+      "ESP32-S3 Pico D1"
     ],
     [
       "a5052775-3b39-45ce-a671-c6973312eaaf",
