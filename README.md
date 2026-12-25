@@ -46,9 +46,11 @@ USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPSM82903 ----> +3V3
 +5V_EXT -------> power mux
 ```
 
-- The mux feeds the board from either input and allows both to be connected.
+- **`+5V_EXT` is 5 V only.** Do not connect 12 V or vehicle power; convert it to 5 V first. Vehicle voltage can overheat D505, and spikes can exceed the mux's 24 V limit.
+- The mux feeds the board from either input and allows both to be connected. From v1.1, USB has priority when both are present.
+- Unplugging USB while running from both may cause a brief dip on the 3.3 V supply, which could reset the ESP32.
 - **Current limit:** about 1.24 A nominal, set by R509 (100k). This covers both the 3.3 V supply and anything drawn from `+5V_FUSED`. The buck's 3 A rating is headroom.
-- **Overvoltage:** each input is cut off above about 6.2 V.
+- **Overvoltage:** USB is cut off above about 6.2 V, and `+5V_EXT` above about 6.5 V (6.2 V on v1.0).
 - `+5V_FUSED` is protected by the mux's electronic current limit; there is no physical fuse.
 
 ## LEDs
@@ -86,6 +88,7 @@ To force download mode, for example on a blank board or if firmware has stopped 
 These affect v1.0, the boards ordered in June 2026. They have no revision marking.
 
 - **Reversed external 5 V:** D505 is a unidirectional TVS on these boards, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED from lighting. Found by analysis, not bench-tested. Fixed in v1.1.
+- **No fixed USB priority:** with USB and external 5 V both connected, the mux picks the higher voltage instead of always using USB. Found by analysis, not bench-tested. Changed in v1.1.
 
 ### Next revision (v1.1)
 
@@ -93,10 +96,12 @@ Marked `v1.1` on the back, next to the copyright date. Not built yet.
 
 - [x] Replace D505 with a bidirectional TVS, and use the same part for D501-D505
 - [x] Change the Boot and Reset buttons from side-press to top-press (Omron B3U-1000P, same footprint)
+- [x] Give USB priority over external 5 V: R506 to 26.1k, R507 to 0R, R508 to 5.1k
 
 ### To verify
 
-- [ ] Which input the mux selects when USB and external 5 V are both connected. USB priority is intended.
+- [ ] USB priority on the first v1.1 board: with USB connected and about 5.3 V on `+5V_EXT`, the green LED should stay lit.
+- [ ] Whether unplugging USB while external 5 V is connected resets the ESP32.
 
 ## Files
 

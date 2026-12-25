@@ -10901,7 +10901,7 @@
 				(justify bottom mirror)
 			)
 		)
-		(property "Value" "26k1"
+		(property "Value" "5k1"
 			(at 0 -1 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -10929,7 +10929,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
+		(property "Description" "-55℃~+155℃ 25V 5.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -10957,7 +10957,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -10971,7 +10971,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C910625"
+		(property "LCSC" "C226588"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -10985,7 +10985,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -10999,7 +10999,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16366,7 +16366,7 @@
 				(justify bottom mirror)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "26k1"
 			(at 0 -1 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16394,7 +16394,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100kΩ, 25V, 50mW, Thick Film, ±1% 0201 SMD"
+		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16422,7 +16422,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-07100KL"
+		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16436,7 +16436,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C226394"
+		(property "LCSC" "C910625"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16450,7 +16450,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-07100KL/5894217"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -16464,7 +16464,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-07100KL?qs=NgbZBzc1CyEjM8v3NDhy8g%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20053,7 +20053,7 @@
 				(justify bottom mirror)
 			)
 		)
-		(property "Value" "26k1"
+		(property "Value" "0R"
 			(at 0 -1 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20067,7 +20067,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20081,7 +20081,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
+		(property "Description" "-55℃~+155℃ 0Ω Thick Film Resistor ±1% 0201SMD AEC-Q200"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20095,7 +20095,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20109,7 +20109,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
+		(property "Manufacturer Part Number" "0201WMF0000TEE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20123,7 +20123,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C910625"
+		(property "LCSC" "C473473"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20137,7 +20137,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
+		(property "Distributor Link 1" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -20151,7 +20151,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Royalohm/0201WMF0000TEE?qs=e8oIoAS2J1Q67JC%252BrrNJuA%3D%3D"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")

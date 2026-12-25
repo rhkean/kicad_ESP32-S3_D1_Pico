@@ -8306,7 +8306,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "26k1"
 			(at 55.88 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8338,7 +8338,7 @@
 				)
 			)
 		)
-		(property "Description" "100kΩ, 25V, 50mW, Thick Film, ±1% 0201 SMD"
+		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
 			(at 55.88 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8360,7 +8360,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-07100KL"
+		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
 			(at 55.88 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -8371,7 +8371,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C226394"
+		(property "LCSC" "C910625"
 			(at 55.88 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -8382,7 +8382,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-07100KL/5894217"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
 			(at 55.88 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -8393,7 +8393,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-07100KL?qs=NgbZBzc1CyEjM8v3NDhy8g%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
 			(at 55.88 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -11530,7 +11530,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "26k1"
+		(property "Value" "0R"
 			(at 55.88 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11551,7 +11551,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
+		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
 			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11562,7 +11562,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
+		(property "Description" "-55℃~+155℃ 0Ω Thick Film Resistor ±1% 0201SMD AEC-Q200"
 			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11573,7 +11573,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11584,7 +11584,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
+		(property "Manufacturer Part Number" "0201WMF0000TEE"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11595,7 +11595,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C910625"
+		(property "LCSC" "C473473"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11606,7 +11606,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
+		(property "Distributor Link 1" ""
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11617,7 +11617,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Royalohm/0201WMF0000TEE?qs=e8oIoAS2J1Q67JC%252BrrNJuA%3D%3D"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -12655,7 +12655,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "26k1"
+		(property "Value" "5k1"
 			(at 55.88 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12687,7 +12687,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
+		(property "Description" "-55℃~+155℃ 25V 5.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
 			(at 55.88 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12709,7 +12709,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
 			(at 55.88 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -12720,7 +12720,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C910625"
+		(property "LCSC" "C226588"
 			(at 55.88 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -12731,7 +12731,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
 			(at 55.88 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -12742,7 +12742,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
 			(at 55.88 154.94 90)
 			(hide yes)
 			(show_name no)
