@@ -1,0 +1,105 @@
+# ESP32-S3 D1 Pico
+
+A compact ESP32-S3 development board in the D1 Mini32 (ESP32 D1 Mini) header footprint, built around the ESP32-S3-PICO-1 system-in-package. Designed in KiCad and assembled by JLCPCB.
+
+It began as the MCU hat for a WLED automotive underglow controller, stacking onto a QuinLED DigUno, and is now a general-purpose board.
+
+## Specifications
+
+| | |
+|---|---|
+| MCU | ESP32-S3-PICO-1-N8R2 (8 MB flash, 2 MB PSRAM) |
+| Power input | USB-C, or external 5 V on the header |
+| 3.3 V supply | TPSM82903 buck module (3 A part; see [current limit](#power)) |
+| USB | USB-C, native ESP32-S3 USB (IO19/IO20) |
+| Antenna | Johanson 2450AT07A0100 2.4 GHz chip antenna |
+| Size | About 31 x 31 mm, 6 layers, components on both sides |
+
+## Pinout
+
+Viewed from the top (component side with the MCU), antenna at the top and USB-C at the bottom. Numbers are the header pin numbers in the schematic.
+
+| Outer left | Inner left | | Inner right | Outer right |
+|---|---|---|---|---|
+| 1: GND | 11: EN / RST | | 21: IO46 | 31: GND0 |
+| 2: GND | 12: IO00 | | 22: IO45 | 32: IO44 |
+| 3: IO01 | 13: IO02 | | 23: IO43 | 33: IO42 |
+| 4: IO03 | 14: IO04 | | 24: IO40 | 34: IO41 |
+| 5: IO10 | 15: IO09 | | 25: IO38 | 35: IO39 |
+| 6: IO12 | 16: IO11 | | 26: IO48 | 36: IO47 |
+| 7: IO14 | 17: IO13 | | 27: GND | 37: IO21 |
+| 8: +3V3 out | 18: +3V3 | | 28: +5V_EXT in | 38: IO18 |
+| 9: +5V_FUSED out | 19: IO06 | | 29: IO17 | 39: IO16 |
+| 10: IO07 | 20: IO05 | | 30: IO08 | 40: IO15 |
+
+- **GPIO is 3.3 V only.**
+- **Strapping pins:** IO00 (pulled up), IO45 and IO46 (pulled down) have 5.1k resistors. IO03 is also a strapping pin and has no external resistor.
+- **Series resistors:** IO09, IO11-IO14, IO21, IO47 and IO48 have 33R in series.
+- **IO02** also drives the activity LED.
+- **GND0** (pin 31) is not connected to GND, or to anything else, on this board. It was reserved as a separate return for relay flyback current.
+- **Not on the header:** IO19/IO20 (used for USB) and IO33-IO37.
+
+## Power
+
+```
+USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPSM82903 ----> +3V3
++5V_EXT -------> power mux
+```
+
+- The mux feeds the board from either input and allows both to be connected.
+- **Current limit:** about 1.24 A nominal, set by R509 (100k). This covers both the 3.3 V supply and anything drawn from `+5V_FUSED`. The buck's 3 A rating is headroom.
+- **Overvoltage:** each input is cut off above about 6.2 V.
+- `+5V_FUSED` is protected by the mux's electronic current limit; there is no physical fuse.
+
+## LEDs
+
+| LED | Meaning |
+|---|---|
+| Blue | Activity, on IO02. **Active low:** lit when IO02 is low |
+| Green | Running from USB |
+| Orange | Running from external 5 V |
+| Red (back) | External 5 V polarity is reversed (see [known issues](#known-issues)) |
+
+The LEDs are dim by design.
+
+## Flashing
+
+The board normally flashes over USB with no button presses.
+
+To force download mode, for example on a blank board or if firmware has stopped USB from responding:
+
+1. Hold **Boot**, or connect IO00 (pin 12) to GND.
+2. Press and release **Reset**.
+3. Release Boot, then flash.
+
+## Design notes
+
+- **Layers:** top signal, In1 ground, In2 signal and ground, In3 ground, In4 power (+3V3 and VBUS), bottom signal and power.
+- **Antenna:** copper is kept clear on all layers in an area of about 5 x 3 mm, following the manufacturer's layout. The matching network is a 0R link (R411), with two unpopulated positions (C406, C407) for tuning.
+- **3.3 V setting:** 26.1k on the buck's S-CONF pin with VSET left open selects a fixed 3.3 V output.
+- **Reverse polarity:** a Schottky diode (D506) in the mux's ground connection blocks current through the mux if external 5 V is reversed.
+- **Few unique parts:** resistor values are limited to 0R, 33R, 470R, 5.1k, 26.1k and 100k to reduce assembly cost.
+
+## Known issues
+
+- **Reversed external 5 V:** D505 is a unidirectional TVS, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED from lighting. Found by analysis, not bench-tested.
+
+### Planned for the next revision
+
+- [ ] Replace D505 with a bidirectional TVS
+- [ ] Change the Boot and Reset buttons from side-press to top-press
+
+### To verify
+
+- [ ] Which input the mux selects when USB and external 5 V are both connected. USB priority is intended.
+
+## Files
+
+| Path | Contents |
+|---|---|
+| `ESP32-S3 Pico D1.kicad_pro` | KiCad project; open this one |
+| `ESP32-S3 Pico D1-Main.kicad_sch` | Header and connections between sheets |
+| `ESP32-S3-PICO-1.kicad_sch` | MCU, antenna and series resistors |
+| `USB_Power_Interface.kicad_sch` | USB-C, power mux and buck converter |
+| `User_Interface.kicad_sch` | Buttons and LEDs |
+| `jlcpcb/production_files/` | Gerbers, BOM and placement file for JLCPCB |
