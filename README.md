@@ -103,3 +103,17 @@ To force download mode, for example on a blank board or if firmware has stopped 
 | `USB_Power_Interface.kicad_sch` | USB-C, power mux and buck converter |
 | `User_Interface.kicad_sch` | Buttons and LEDs |
 | `jlcpcb/production_files/` | Gerbers, BOM and placement file for JLCPCB |
+
+## License
+
+Copyright (c) 2026 Robert Kean
+
+This source describes Open Hardware and is licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W v2). You may use, modify and distribute it, and make products from it, under the terms of that licence. See [LICENSE](LICENSE) for the full text.
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. See the licence for the applicable conditions.
+
+SPDX-License-Identifier: `CERN-OHL-W-2.0`
+
+Source location: <https://github.com/rhkean/kicad_ESP32-S3_D1_Pico>
+
+This project is not affiliated with or endorsed by Espressif Systems. ESP32-S3 is named only to identify the chip used.
