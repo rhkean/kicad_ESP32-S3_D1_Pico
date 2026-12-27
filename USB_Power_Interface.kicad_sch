@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "ESP32-S3 D1 Pico")
-		(date "2026-12-25")
-		(rev "1.1")
+		(date "2026-12-26")
+		(rev "2.0")
 	)
 	(lib_symbols
 		(symbol "Device:C"

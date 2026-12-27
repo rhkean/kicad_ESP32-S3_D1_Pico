@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "ESP32-S3 D1 Pico")
-		(date "2026-12-25")
-		(rev "1.1")
+		(date "2026-12-26")
+		(rev "2.0")
 	)
 	(lib_symbols
 		(symbol "PersonalSchematicSymbolLibrary:ESP32-S3_D1_Pico"
@@ -106,7 +106,7 @@
 				(pin bidirectional line
 					(at -2.54 -5.08 0)
 					(length 2.54)
-					(name "IO01"
+					(name "IO09"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -120,11 +120,12 @@
 							)
 						)
 					)
+					(alternate "FSPI_{HD}" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -2.54 -7.62 0)
 					(length 2.54)
-					(name "IO03"
+					(name "IO10"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -138,11 +139,12 @@
 							)
 						)
 					)
+					(alternate "~{FSPI_{CS0}}" output line)
 				)
 				(pin bidirectional line
 					(at -2.54 -10.16 0)
 					(length 2.54)
-					(name "IO10"
+					(name "IO11"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -156,7 +158,8 @@
 							)
 						)
 					)
-					(alternate "~{FSPI_{CS0}}" output line)
+					(alternate "FSPI_{D}" bidirectional line)
+					(alternate "FSPI_{MOSI}" output line)
 				)
 				(pin bidirectional line
 					(at -2.54 -12.7 0)
@@ -180,7 +183,7 @@
 				(pin bidirectional line
 					(at -2.54 -15.24 0)
 					(length 2.54)
-					(name "IO14"
+					(name "IO13"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -194,7 +197,8 @@
 							)
 						)
 					)
-					(alternate "FSPI_{WP}" bidirectional line)
+					(alternate "FSPI_{MISO}" input line)
+					(alternate "FSPI_{Q}" bidirectional line)
 				)
 				(pin passive line
 					(at -2.54 -17.78 0)
@@ -237,7 +241,7 @@
 				(pin bidirectional line
 					(at -2.54 -22.86 0)
 					(length 2.54)
-					(name "IO07"
+					(name "IO14"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -251,6 +255,7 @@
 							)
 						)
 					)
+					(alternate "FSPI_{WP}" bidirectional line)
 				)
 				(pin input line
 					(at 17.78 0 180)
@@ -327,7 +332,7 @@
 				(pin bidirectional line
 					(at 17.78 -10.16 180)
 					(length 2.54)
-					(name "IO09"
+					(name "IO01"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -341,12 +346,11 @@
 							)
 						)
 					)
-					(alternate "FSPI_{HD}" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 17.78 -12.7 180)
 					(length 2.54)
-					(name "IO11"
+					(name "IO03"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -360,13 +364,11 @@
 							)
 						)
 					)
-					(alternate "FSPI_{D}" bidirectional line)
-					(alternate "FSPI_{MOSI}" output line)
 				)
 				(pin bidirectional line
 					(at 17.78 -15.24 180)
 					(length 2.54)
-					(name "IO13"
+					(name "IO07"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -380,8 +382,6 @@
 							)
 						)
 					)
-					(alternate "FSPI_{MISO}" input line)
-					(alternate "FSPI_{Q}" bidirectional line)
 				)
 				(pin passive line
 					(at 17.78 -17.78 180)
@@ -2725,7 +2725,7 @@
 		)
 		(uuid "132cab4c-7b62-4187-8926-70db5d239f47")
 	)
-	(hierarchical_label "IO03"
+	(hierarchical_label "IO10"
 		(shape bidirectional)
 		(at 114.3 137.16 180)
 		(effects
@@ -2791,7 +2791,7 @@
 		)
 		(uuid "4af3552a-1318-495f-8e8a-496cccf4a650")
 	)
-	(hierarchical_label "IO11"
+	(hierarchical_label "IO03"
 		(shape bidirectional)
 		(at 139.7 142.24 0)
 		(effects
@@ -2835,7 +2835,7 @@
 		)
 		(uuid "64f6dff4-9ee5-4b78-b890-412445961760")
 	)
-	(hierarchical_label "IO09"
+	(hierarchical_label "IO01"
 		(shape bidirectional)
 		(at 139.7 139.7 0)
 		(effects
@@ -2857,7 +2857,7 @@
 		)
 		(uuid "8ae6aa2c-a286-4842-bbb8-9bee6b050ff1")
 	)
-	(hierarchical_label "IO14"
+	(hierarchical_label "IO13"
 		(shape bidirectional)
 		(at 114.3 144.78 180)
 		(effects
@@ -2956,7 +2956,7 @@
 		)
 		(uuid "bb5207ab-2e15-47ee-87f5-356db9ad5079")
 	)
-	(hierarchical_label "IO07"
+	(hierarchical_label "IO14"
 		(shape bidirectional)
 		(at 114.3 152.4 180)
 		(effects
@@ -3022,7 +3022,7 @@
 		)
 		(uuid "d9aff1cb-257e-49c0-9b15-1972473d4b6e")
 	)
-	(hierarchical_label "IO10"
+	(hierarchical_label "IO11"
 		(shape bidirectional)
 		(at 114.3 139.7 180)
 		(effects
@@ -3055,7 +3055,7 @@
 		)
 		(uuid "e6076218-15df-4add-ae06-0a1ee9318e4c")
 	)
-	(hierarchical_label "IO13"
+	(hierarchical_label "IO07"
 		(shape bidirectional)
 		(at 139.7 144.78 0)
 		(effects
@@ -3077,7 +3077,7 @@
 		)
 		(uuid "f3df003c-a700-4275-8d4e-cc88b9434db9")
 	)
-	(hierarchical_label "IO01"
+	(hierarchical_label "IO09"
 		(shape bidirectional)
 		(at 114.3 134.62 180)
 		(effects
