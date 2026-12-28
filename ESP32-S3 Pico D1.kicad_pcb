@@ -5747,7 +5747,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/ESP32-S3 Pico D1-Main/IO05")
-			(pinfunction "I005_20")
+			(pinfunction "IO05_20")
 			(pintype "bidirectional")
 			(uuid "36684991-f25f-48d1-bd7e-9e8a2c542642")
 		)
