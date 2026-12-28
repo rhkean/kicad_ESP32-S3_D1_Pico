@@ -305,16 +305,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "My Power DCDC:TPSM8290x"
+		(symbol "My Power DCDC:TPS82130"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -322,10 +318,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "TPSM8290x"
+			(property "Value" "TPS82130"
 				(at 5.08 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -333,134 +327,99 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Personal_FootprintLibrary:uSIP-8-1EP_3.0x2.8_SIL0008D"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpsm82903.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps82130.pdf"
 				(at 10.16 -30.48 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
-			(property "Description" "3-17V, 3A input, stepdown, DC/DC converter, Texas uSIP-11"
+			(property "Description" "3-17V input, 3A step-down DC/DC converter module, integrated inductor, Texas MicroSiP-8"
 				(at 10.16 -27.94 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
 			(property "Manufacturer" "TI"
 				(at 10.16 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
-			(property "Manufacturer Part Number" "TPSM82903SISR"
+			(property "Manufacturer Part Number" "TPS82130SILR"
 				(at 12.7 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
-			(property "LCSC" "C6290583"
+			(property "LCSC" "C473914"
 				(at 10.16 -33.02 0)
 				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
-			(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/TPSM82903SISR/17748443"
+			(property "Distributor Link 1" ""
 				(at 10.16 -35.56 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
-			(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Texas-Instruments/TPSM82903SISR?qs=IPgv5n7u5QZzFdkAEGNjcA%3D%3D"
+			(property "Distributor Link 2" ""
 				(at 10.16 -38.1 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
+					(hide yes)
 				)
 			)
-			(property "ki_keywords" "3V-17V, 3A, Buck Converter, uSIP-11, integrated inductor"
+			(property "ki_keywords" "3V-17V, 3A, Buck Converter, uSIP-8, integrated inductor"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(symbol "TPSM8290x_0_0"
-				(pin passive line
+			(symbol "TPS82130_0_0"
+				(pin power_in line
 					(at -2.54 -2.54 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -5.08 0)
 					(length 2.54)
 					(name "VIN"
 						(effects
@@ -487,25 +446,7 @@
 							)
 						)
 					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 -10.16 180)
-					(length 2.54)
-					(name "PG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -514,34 +455,16 @@
 					)
 				)
 				(pin input line
-					(at -2.54 -15.24 0)
+					(at -2.54 -12.7 0)
 					(length 2.54)
-					(name "FB/VSET"
+					(name "SS/TR"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 -5.08 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -559,7 +482,61 @@
 							)
 						)
 					)
-					(number "10"
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -5.08 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 17.78 -10.16 180)
+					(length 2.54)
+					(name "PG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 -12.7 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -577,7 +554,26 @@
 							)
 						)
 					)
-					(number "11"
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -25.4 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -586,63 +582,7 @@
 					)
 				)
 			)
-			(symbol "TPSM8290x_1_0"
-				(pin input line
-					(at -2.54 -12.7 0)
-					(length 2.54)
-					(name "SCONF"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 17.78 -12.7 180)
-					(length 2.54)
-					(name "SS/TR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 17.78 -15.24 180)
-					(length 2.54)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TPSM8290x_1_1"
+			(symbol "TPS82130_1_1"
 				(rectangle
 					(start 0 0)
 					(end 15.24 -22.86)
@@ -2603,7 +2543,7 @@
 	)
 	(text "*"
 		(exclude_from_sim no)
-		(at 137.16 140.97 0)
+		(at 172.212 127.635 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2611,6 +2551,28 @@
 			(justify left bottom)
 		)
 		(uuid "93249519-74c5-408c-ad9b-1c21159eb66d")
+	)
+	(text "*"
+		(exclude_from_sim no)
+		(at 172.212 135.255 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ded6535-7664-4383-8d9d-e164d510ebca")
+	)
+	(text "*"
+		(exclude_from_sim no)
+		(at 172.212 142.875 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9b01b7a-20e7-47db-9e71-83f79a5fd415")
 	)
 	(text "* E96 Resistor Series, 1% Accuracy, Temperature Coefficient better or equal than ±200 ppm/°C"
 		(exclude_from_sim no)
@@ -2622,6 +2584,12 @@
 			(justify top)
 		)
 		(uuid "d230ae6e-17b8-476b-b78e-be1d6a9232a4")
+	)
+	(junction
+		(at 170.18 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abc59933-cda0-4a4f-a0a7-08cd084a58aa")
 	)
 	(junction
 		(at 60.96 99.06)
@@ -2720,7 +2688,7 @@
 		(uuid "5905676c-6f84-4c3f-8457-6fb61a41f32a")
 	)
 	(junction
-		(at 154.94 143.51)
+		(at 154.94 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e032f2b-0a10-4e7a-b0d4-1e570b0dfd45")
@@ -2864,12 +2832,6 @@
 		(uuid "c2b7e04b-d0e1-46f7-bcc6-3cddca112060")
 	)
 	(junction
-		(at 139.7 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ced7b7bf-6c34-45ed-afe1-40601280ed0d")
-	)
-	(junction
 		(at 129.54 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2928,16 +2890,52 @@
 		(uuid "24ad5f3c-fd49-4e59-8018-6c39914db911")
 	)
 	(no_connect
-		(at 144.78 132.08)
-		(uuid "6497ddca-c95f-4a71-91f2-6d818f2e89fb")
-	)
-	(no_connect
 		(at 101.6 66.04)
 		(uuid "b34340f1-91f4-4719-bbfb-45ea9a007cee")
 	)
 	(no_connect
-		(at 165.1 129.54)
+		(at 165.1 127)
 		(uuid "ce8d5ebd-bcc8-4755-a92c-3a28b7f4f330")
+	)
+	(wire
+		(pts
+			(xy 154.94 144.78) (xy 170.18 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8c56b3b-a241-47d8-a83c-1716eb54f2d9")
+	)
+	(wire
+		(pts
+			(xy 154.94 142.24) (xy 154.94 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50bc0934-ebdc-4555-9d17-bcdd6e4fd096")
+	)
+	(wire
+		(pts
+			(xy 165.1 129.54) (xy 170.18 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbe98a3d-7864-4191-9ece-f81e26430515")
+	)
+	(wire
+		(pts
+			(xy 139.7 119.38) (xy 139.7 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed4f95e-915d-4b0d-9fd4-fa23cb0cc2a7")
 	)
 	(wire
 		(pts
@@ -3158,16 +3156,6 @@
 			(type default)
 		)
 		(uuid "1d636b54-c83b-4b40-9413-bceb4c3fdb4a")
-	)
-	(wire
-		(pts
-			(xy 139.7 119.38) (xy 139.7 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f00be13-e429-43ad-9bf1-30c9eda513af")
 	)
 	(wire
 		(pts
@@ -3541,16 +3529,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 143.51) (xy 154.94 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b9967e2-cbf9-4d9e-bfc5-edf69af8cd7f")
-	)
-	(wire
-		(pts
 			(xy 134.62 119.38) (xy 134.62 120.65)
 		)
 		(stroke
@@ -3871,16 +3849,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 143.51) (xy 154.94 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "984d88cf-c6e1-4a14-a041-0f682f916d30")
-	)
-	(wire
-		(pts
 			(xy 91.44 121.92) (xy 91.44 119.38)
 		)
 		(stroke
@@ -3958,16 +3926,6 @@
 			(type default)
 		)
 		(uuid "a47012cb-76e3-427d-ab66-4e51592f51cf")
-	)
-	(wire
-		(pts
-			(xy 139.7 121.92) (xy 139.7 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a690e589-92f0-489d-bd27-9b3b14b1fc45")
 	)
 	(wire
 		(pts
@@ -4161,26 +4119,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 143.51) (xy 170.18 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1ea530e-7d95-43a8-acd9-0de7d734c8e9")
-	)
-	(wire
-		(pts
-			(xy 170.18 127) (xy 170.18 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2815464-1b92-4829-a5c2-ebad0833fa14")
-	)
-	(wire
-		(pts
 			(xy 38.1 142.24) (xy 43.18 142.24)
 		)
 		(stroke
@@ -4218,16 +4156,6 @@
 			(type default)
 		)
 		(uuid "c7cc35d7-1316-4154-bf15-032715545ddc")
-	)
-	(wire
-		(pts
-			(xy 139.7 121.92) (xy 144.78 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8b35e8c-17e9-4376-ae6d-b69629639c28")
 	)
 	(wire
 		(pts
@@ -4518,16 +4446,6 @@
 			(type default)
 		)
 		(uuid "f09f79b3-9228-436c-818a-1306d6f49f75")
-	)
-	(wire
-		(pts
-			(xy 165.1 127) (xy 170.18 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f197c983-1937-4bf7-8d9c-c8f779b08e7c")
 	)
 	(wire
 		(pts
@@ -4859,7 +4777,7 @@
 		)
 		(uuid "a99bfe23-82ea-40cb-8a69-2383c0da3007")
 	)
-	(label "SCONFd"
+	(label "SS2"
 		(at 144.78 129.54 180)
 		(effects
 			(font
@@ -4868,6 +4786,16 @@
 			(justify right bottom)
 		)
 		(uuid "bf7e63ab-fe95-4414-b5d3-f1fd6aaf1181")
+	)
+	(label "FB"
+		(at 165.1 129.54 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "722a43d8-456a-470a-9857-5870058628aa")
 	)
 	(label "CC2"
 		(at 101.6 58.42 0)
@@ -9379,7 +9307,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 137.16 180)
+		(at 170.18 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9387,20 +9315,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "93075c8d-2894-4295-ae1a-c4bb51405cf8")
+		(uuid "a6533dbe-d921-46b2-8541-f6aa99766958")
 		(property "Reference" "R510"
-			(at 138.43 137.16 90)
+			(at 168.91 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 0.889 0.889)
 				)
-				(justify top)
+				(justify bottom)
 			)
 		)
-		(property "Value" "26k1"
-			(at 139.7 137.16 90)
+		(property "Value" "100k"
+			(at 170.18 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9410,7 +9338,7 @@
 			)
 		)
 		(property "Footprint" "My Resistors:R_0201_Dense"
-			(at 141.478 137.16 90)
+			(at 168.402 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9421,7 +9349,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
-			(at 139.7 137.16 0)
+			(at 170.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9431,8 +9359,8 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
-			(at 139.7 137.16 0)
+		(property "Description" "100kΩ, 25V, 50mW, Thick Film, ±1% 0201 SMD"
+			(at 170.18 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9443,7 +9371,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 139.7 137.16 90)
+			(at 170.18 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9453,8 +9381,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
-			(at 139.7 137.16 90)
+		(property "Manufacturer Part Number" "AC0201FR-07100KL"
+			(at 170.18 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,8 +9392,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C910625"
-			(at 139.7 137.16 90)
+		(property "LCSC" "C226394"
+			(at 170.18 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9475,8 +9403,8 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
-			(at 139.7 137.16 90)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-07100KL/5894217"
+			(at 170.18 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9486,8 +9414,8 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
-			(at 139.7 137.16 90)
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-07100KL?qs=NgbZBzc1CyEjM8v3NDhy8g%3D%3D"
+			(at 170.18 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9498,7 +9426,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 139.7 137.16 90)
+			(at 170.18 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9509,7 +9437,164 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 139.7 137.16 90)
+			(at 170.18 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "43a07beb-7294-477b-8a86-d5b743037366")
+		)
+		(pin "1"
+			(uuid "00a8ff3a-7435-4182-b4fa-0cb093b4c9f7")
+		)
+		(instances
+			(project "ESP32-S3 Pico D1"
+				(path "/2e11fda6-397f-44e4-8131-fa876b821c34/a5052775-3b39-45ce-a671-c6973312eaaf/b54ccb04-8c3a-4aa7-9b86-fdcd04cea18a"
+					(reference "R510")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 170.18 133.35 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6287ad5e-1316-4c0b-b677-67120b745528")
+		(property "Reference" "R511"
+			(at 168.91 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "26k1"
+			(at 170.18 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" "My Resistors:R_0201_Dense"
+			(at 171.958 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
+			(at 170.18 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 25V 26.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
+			(at 170.18 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 170.18 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "AC0201FR-0726K1L"
+			(at 170.18 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C910625"
+			(at 170.18 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0726K1L/5894466"
+			(at 170.18 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0726K1L?qs=NgbZBzc1CyHdkzjeC2WcqA%3D%3D"
+			(at 170.18 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 170.18 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 170.18 133.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9520,15 +9605,330 @@
 			)
 		)
 		(pin "1"
-			(uuid "ff27ac0a-cbd5-4f65-be2f-b6efee7644aa")
+			(uuid "fd4901c6-f8e9-40ea-aa02-412824d491cd")
 		)
 		(pin "2"
-			(uuid "b461c050-e11e-4397-9447-0025b9c2a99d")
+			(uuid "eee2d29e-bd4e-4859-89f6-fa005cb95c78")
 		)
 		(instances
 			(project "ESP32-S3 Pico D1"
 				(path "/2e11fda6-397f-44e4-8131-fa876b821c34/a5052775-3b39-45ce-a671-c6973312eaaf/b54ccb04-8c3a-4aa7-9b86-fdcd04cea18a"
-					(reference "R510")
+					(reference "R511")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 170.18 140.97 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc1b326b-8740-4d7d-ba22-f83ca8c6cb44")
+		(property "Reference" "R512"
+			(at 168.91 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify top)
+			)
+		)
+		(property "Value" "5k1"
+			(at 170.18 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" "My Resistors:R_0201_Dense"
+			(at 171.958 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
+			(at 170.18 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 25V 5.1kΩ 50mW Thick Film Resistor ±1% ±200ppm/℃ 0201"
+			(at 170.18 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 170.18 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "AC0201FR-075K1L"
+			(at 170.18 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C226588"
+			(at 170.18 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-075K1L/5894738"
+			(at 170.18 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-075K1L?qs=NgbZBzc1CyEpZtmyay6EFQ%3D%3D"
+			(at 170.18 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 170.18 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 170.18 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af542509-71b3-4c93-b595-ff93b625f85a")
+		)
+		(pin "2"
+			(uuid "2ccd0ea5-7f32-4ba4-8854-d0f18a6e0089")
+		)
+		(instances
+			(project "ESP32-S3 Pico D1"
+				(path "/2e11fda6-397f-44e4-8131-fa876b821c34/a5052775-3b39-45ce-a671-c6973312eaaf/b54ccb04-8c3a-4aa7-9b86-fdcd04cea18a"
+					(reference "R512")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 139.7 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "238224a5-7f6c-4e4b-8e56-70afcdce6f49")
+		(property "Reference" "C515"
+			(at 139.7 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "4.7nF"
+			(at 139.7 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "My Capacitors:C_0201_Dense"
+			(at 140.665 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7nF 25V X7R ±10% 0201 MLCC"
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GRM033R71E472KE14D"
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85933"
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM033R71E472KE14D/6606084"
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM033R71E472KE14D?qs=jHkklCh7amioSqhzwzvd8w%3D%3D"
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 139.7 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bd83a2e2-bbaf-449d-b7f4-c8aab07b46d3")
+		)
+		(pin "1"
+			(uuid "b24d95b2-4222-4415-9d44-d486bb11dab0")
+		)
+		(instances
+			(project "ESP32-S3 Pico D1"
+				(path "/2e11fda6-397f-44e4-8131-fa876b821c34/a5052775-3b39-45ce-a671-c6973312eaaf/b54ccb04-8c3a-4aa7-9b86-fdcd04cea18a"
+					(reference "C515")
 					(unit 1)
 				)
 			)
@@ -11530,7 +11930,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "33R"
 			(at 55.88 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11551,7 +11951,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
 			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11562,7 +11962,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 0Ω Thick Film Resistor ±1% 0201SMD AEC-Q200"
+		(property "Description" "RES SMD 33 OHM 1% 1/20W 0201 AEC-Q200"
 			(at 55.88 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11573,7 +11973,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "YAGEO"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11584,7 +11984,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0201WMF0000TEE"
+		(property "Manufacturer Part Number" "AC0201FR-0733RL"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11595,7 +11995,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C473473"
+		(property "LCSC" "C226514"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11606,7 +12006,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/AC0201FR-0733RL/5894558"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11617,7 +12017,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Royalohm/0201WMF0000TEE?qs=e8oIoAS2J1Q67JC%252BrrNJuA%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/YAGEO/AC0201FR-0733RL?qs=NgbZBzc1CyGsdL%2FSauAQCA%3D%3D"
 			(at 55.88 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -11868,7 +12268,7 @@
 		)
 	)
 	(symbol
-		(lib_id "My Power DCDC:TPSM8290x")
+		(lib_id "My Power DCDC:TPS82130")
 		(at 147.32 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -11888,7 +12288,7 @@
 				)
 			)
 		)
-		(property "Value" "TPSM82903"
+		(property "Value" "TPS82130"
 			(at 152.4 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11898,7 +12298,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Personal_FootprintLibrary:uSIP-11_3.0x2.8"
+		(property "Footprint" "Personal_FootprintLibrary:uSIP-8-1EP_3.0x2.8_SIL0008D"
 			(at 147.32 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11910,7 +12310,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpsm82903.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps82130.pdf"
 			(at 157.48 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -11922,7 +12322,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Description" "3-17V, 3A input, stepdown, DC/DC converter, Texas uSIP-11"
+		(property "Description" "3-17V input, 3A step-down DC/DC converter module, integrated inductor, Texas MicroSiP-8"
 			(at 157.48 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11946,7 +12346,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer Part Number" "TPSM82903SISR"
+		(property "Manufacturer Part Number" "TPS82130SILR"
 			(at 160.02 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11958,7 +12358,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "LCSC" "C6290583"
+		(property "LCSC" "C473914"
 			(at 157.48 149.86 0)
 			(hide yes)
 			(show_name yes)
@@ -11970,7 +12370,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/TPSM82903SISR/17748443"
+		(property "Distributor Link 1" ""
 			(at 157.48 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11982,7 +12382,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Texas-Instruments/TPSM82903SISR?qs=IPgv5n7u5QZzFdkAEGNjcA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 157.48 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12033,12 +12433,6 @@
 		)
 		(pin "9"
 			(uuid "4296c35d-5626-49a3-87d2-561a280aa07f")
-		)
-		(pin "11"
-			(uuid "1fccdbf2-3e12-4f62-843d-7d45be8265e7")
-		)
-		(pin "10"
-			(uuid "1c342300-8791-4c09-ae9b-5ad4634e2393")
 		)
 		(pin "8"
 			(uuid "0647a1c4-be5a-421c-b6c1-081c0fbde91a")

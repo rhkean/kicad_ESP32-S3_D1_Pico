@@ -10,7 +10,7 @@ It began as the MCU hat for a WLED automotive underglow controller, stacking ont
 |---|---|
 | MCU | ESP32-S3-PICO-1-N8R2 (8 MB flash, 2 MB PSRAM) |
 | Power input | USB-C, or external 5 V on the header |
-| 3.3 V supply | TPSM82903 buck module (3 A part; see [current limit](#power)) |
+| 3.3 V supply | TPS82130 buck module (3 A part; see [current limit](#power)) |
 | USB | USB-C, native ESP32-S3 USB (IO19/IO20) |
 | Antenna | Johanson 2450AT07A0100 2.4 GHz chip antenna |
 | Size | About 31 x 31 mm, 6 layers, components on both sides |
@@ -44,7 +44,7 @@ Viewed from the top (component side with the MCU), antenna at the top and USB-C 
 ## Power
 
 ```
-USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPSM82903 ----> +3V3
+USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPS82130  ----> +3V3
 +5V_EXT -------> power mux
 ```
 
@@ -61,8 +61,8 @@ USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPSM82903 ----> +3V3
 |---|---|
 | Blue | Activity, on IO02. **Active low:** lit when IO02 is low |
 | Green | Running from USB |
-| Orange | Running from external 5 V |
-| Red (back) | External 5 V polarity is reversed (see [known issues](#known-issues)) |
+| Orange (front) | Running from external 5 V |
+| Orange (back) | External 5 V polarity is reversed (see [known issues](#known-issues)) |
 
 The LEDs are dim by design.
 
@@ -79,17 +79,17 @@ To force download mode, for example on a blank board or if firmware has stopped 
 ## Design notes
 
 - **Layers:** top signal, In1 ground, In2 signal and ground, In3 ground, In4 power (+3V3 and VBUS), bottom signal and power.
-- **Antenna:** copper is kept clear on all layers in an area of about 5 x 3 mm, following the manufacturer's layout. The matching network is a 0R link (R411), with two unpopulated positions (C406, C407) for tuning.
-- **3.3 V setting:** 26.1k on the buck's S-CONF pin with VSET left open selects a fixed 3.3 V output.
+- **Antenna:** copper is kept clear on all layers in an area of about 5 x 3 mm, following the manufacturer's layout. The matching network is not fitted: R411 is a copper bridge between its pads, and C406 and C407 are empty. To tune the antenna, cut the bridge and fit parts in all three positions.
+- **3.3 V setting:** R510 (100k) over R511 + R512 (26.1k + 5.1k in series) sets the buck's output to 3.36 V. A bad joint at R510 or the buck's FB pin can raise the output well above 3.3 V, so measure `+3V3` on a new board before connecting anything to it. C515 (4.7 nF) gives about 2.4 ms of soft start.
 - **Reverse polarity:** a Schottky diode (D506) in the mux's ground connection blocks current through the mux if external 5 V is reversed.
 - **Surge protection:** D501-D505 are all the DOWO PESD12VV1BL (LCSC C29779757), a 12 V bidirectional TVS that clamps at 21 V maximum, below the mux's 24 V limit. Order by LCSC number: Nexperia's part of the same name clamps at 38 V.
-- **Few unique parts:** resistor values are limited to 0R, 33R, 470R, 5.1k, 26.1k and 100k to reduce assembly cost.
+- **Few unique parts:** resistor values are limited to 33R, 470R, 5.1k, 26.1k and 100k to reduce assembly cost.
 
 ## Known issues
 
 These affect v1.0, the boards ordered in June 2026. They have no revision marking.
 
-- **Reversed external 5 V:** D505 is a unidirectional TVS on these boards, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED from lighting. Found by analysis, not bench-tested. Fixed in v2.0.
+- **Reversed external 5 V:** D505 is a unidirectional TVS on these boards, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED (orange from v2.0) from lighting. Found by analysis, not bench-tested. Fixed in v2.0.
 - **No fixed USB priority:** with USB and external 5 V both connected, the mux picks the higher voltage instead of always using USB. Found by analysis, not bench-tested. Changed in v2.0.
 
 ### v1.0 pinout
@@ -116,7 +116,7 @@ Marked `v2.0` on the back, next to the copyright date. Not built yet. An interme
 - [x] Move the fast SPI pins to the outer left header row
 - [x] Replace D505 with a bidirectional TVS, and use the same part for D501-D505
 - [x] Change the Boot and Reset buttons from side-press to top-press (Omron B3U-1000P, same footprint)
-- [x] Give USB priority over external 5 V: R506 to 26.1k, R507 to 0R, R508 to 5.1k
+- [x] Give USB priority over external 5 V: R506 to 26.1k, R507 to 33R, R508 to 5.1k
 
 ### To verify
 

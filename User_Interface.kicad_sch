@@ -1269,199 +1269,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PersonalSchematicSymbolLibrary:LED_Red"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LED"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Red"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Description" "Red LED"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ki_keywords" "LED diode Red"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_Red_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LED_Red_1_1"
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 0 0 1)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "PersonalSchematicSymbolLibrary:SW_Push_Button_NO"
 			(pin_numbers
 				(hide yes)
@@ -3479,7 +3286,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 58.42 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3501,7 +3308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRT033R61E104KE01-01.pdf"
+		(property "Datasheet" ""
 			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3512,7 +3319,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 25V X5R ±10% 0201 MLCC"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3534,7 +3341,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRT033R61E104KE01D"
+		(property "Manufacturer Part Number" "GRM033R61C105ME15D"
 			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3545,7 +3352,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C915760"
+		(property "LCSC" "C335102"
 			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3556,7 +3363,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRT033R61E104KE01D/10696558"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/murata-electronics/GRM033R61C105ME15D/10326307"
 			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3567,7 +3374,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRT033R61E104KE01D?qs=qkDYIeTQ%252BEmFaCFBTCLijg%3D%3D"
+		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Murata-Electronics/GRM033R61C105ME15D?qs=u16ybLDytRZR0II5ummfwQ%3D%3D"
 			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5635,7 +5442,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PersonalSchematicSymbolLibrary:LED_Red")
+		(lib_id "PersonalSchematicSymbolLibrary:LED_Orange")
 		(at 182.88 83.82 270)
 		(unit 1)
 		(body_style 1)
@@ -5656,7 +5463,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "Red"
+		(property "Value" "Orange"
 			(at 185.42 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5678,7 +5485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.xinglight.cn/uploadfile/202509/3b6082be0f17ff4.pdf"
+		(property "Datasheet" "https://www.xinglight.cn/uploadfile/202509/3be27c66eca170b.pdf"
 			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5690,7 +5497,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Description" "CHIP LED 0201 RED SMD"
+		(property "Description" "CHIP LED 0201 ORANGE SMD"
 			(at 177.8 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5725,7 +5532,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "XL-0201SURC"
+		(property "Manufacturer Part Number" "XL-0201UOC"
 			(at 182.88 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -5736,7 +5543,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3646923"
+		(property "LCSC" "C5440629"
 			(at 182.88 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -5747,7 +5554,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/xinglight/XL-0201SURC/25672952"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/xinglight/XL-0201UOC/25673204"
 			(at 182.88 83.82 90)
 			(hide yes)
 			(show_name no)

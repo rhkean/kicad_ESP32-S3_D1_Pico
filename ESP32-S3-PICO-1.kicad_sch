@@ -6634,9 +6634,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "cbb1883a-a0ea-4598-bf1e-5f31b1e198d1")
 		(property "Reference" "R411"
@@ -6650,7 +6650,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "Short"
 			(at 185.42 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6660,7 +6660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "My Resistors:R_0201_Dense"
+		(property "Footprint" "My Resistors:R_0201_Shorted"
 			(at 185.42 77.978 90)
 			(hide yes)
 			(show_name no)
@@ -6671,7 +6671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.royalohm.com/assets/pdf/products/smd/1.pdf"
+		(property "Datasheet" ""
 			(at 185.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6682,7 +6682,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 0Ω Thick Film Resistor ±1% 0201SMD AEC-Q200"
+		(property "Description" "Pads joined by a copper bridge on the board, no part fitted"
 			(at 185.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6693,7 +6693,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" ""
 			(at 185.42 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -6704,7 +6704,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "0201WMF0000TEE"
+		(property "Manufacturer Part Number" ""
 			(at 185.42 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -6715,7 +6715,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C473473"
+		(property "LCSC" ""
 			(at 185.42 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -6737,7 +6737,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Royalohm/0201WMF0000TEE?qs=e8oIoAS2J1Q67JC%252BrrNJuA%3D%3D"
+		(property "Distributor Link 2" ""
 			(at 185.42 76.2 90)
 			(hide yes)
 			(show_name no)
