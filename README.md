@@ -10,7 +10,7 @@ It began as the MCU hat for a WLED automotive underglow controller, stacking ont
 |---|---|
 | MCU | ESP32-S3-PICO-1-N8R2 (8 MB flash, 2 MB PSRAM) |
 | Power input | USB-C, or external 5 V on the header |
-| 3.3 V supply | TPSM82903 buck module (3 A part; see [current limit](#power)) |
+| 3.3 V supply | TPS82130 buck module (3 A part; see [current limit](#power)) |
 | USB | USB-C, native ESP32-S3 USB (IO19/IO20) |
 | Antenna | Johanson 2450AT07A0100 2.4 GHz chip antenna |
 | Size | About 31 x 31 mm, 6 layers, components on both sides |
@@ -23,15 +23,17 @@ Viewed from the top (component side with the MCU), antenna at the top and USB-C 
 |---|---|---|---|---|
 | 1: GND | 11: EN / RST | | 21: IO46 | 31: GND0 |
 | 2: GND | 12: IO00 | | 22: IO45 | 32: IO44 |
-| 3: IO01 | 13: IO02 | | 23: IO43 | 33: IO42 |
-| 4: IO03 | 14: IO04 | | 24: IO40 | 34: IO41 |
-| 5: IO10 | 15: IO09 | | 25: IO38 | 35: IO39 |
-| 6: IO12 | 16: IO11 | | 26: IO48 | 36: IO47 |
-| 7: IO14 | 17: IO13 | | 27: GND | 37: IO21 |
+| 3: IO09 (SPI HD) | 13: IO02 | | 23: IO43 | 33: IO42 |
+| 4: IO10 (SPI CS) | 14: IO04 | | 24: IO40 | 34: IO41 |
+| 5: IO11 (SPI MOSI) | 15: IO01 | | 25: IO38 | 35: IO39 |
+| 6: IO12 (SPI CLK) | 16: IO03 | | 26: IO48 | 36: IO47 |
+| 7: IO13 (SPI MISO) | 17: IO07 | | 27: GND | 37: IO21 |
 | 8: +3V3 out | 18: +3V3 | | 28: +5V_EXT in | 38: IO18 |
 | 9: +5V_FUSED out | 19: IO06 | | 29: IO17 | 39: IO16 |
-| 10: IO07 | 20: IO05 | | 30: IO08 | 40: IO15 |
+| 10: IO14 (SPI WP) | 20: IO05 | | 30: IO08 | 40: IO15 |
 
+- This is the **v2.0** pinout. On v1.0 boards eight header pins are different; see [v1.0 pinout](#v10-pinout).
+- **SPI:** the fast SPI pins (IO09-IO14) are together on the outer left row, in the same order as on the chip. Other SPI functions can be moved between them in firmware.
 - **GPIO is 3.3 V only.**
 - **Strapping pins:** IO00 (pulled up), IO45 and IO46 (pulled down) have 5.1k resistors. IO03 is also a strapping pin and has no external resistor.
 - **Series resistors:** IO09, IO11-IO14, IO21, IO47 and IO48 have 33R in series.
@@ -42,13 +44,15 @@ Viewed from the top (component side with the MCU), antenna at the top and USB-C 
 ## Power
 
 ```
-USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPSM82903 ----> +3V3
+USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPS82130  ----> +3V3
 +5V_EXT -------> power mux
 ```
 
-- The mux feeds the board from either input and allows both to be connected.
+- **`+5V_EXT` is 5 V only.** Do not connect 12 V or vehicle power; convert it to 5 V first. Vehicle voltage can overheat D505, and spikes can exceed the mux's 24 V limit.
+- The mux feeds the board from either input and allows both to be connected. From v2.0, USB has priority when both are present.
+- Unplugging USB while running from both may cause a brief dip on the 3.3 V supply, which could reset the ESP32.
 - **Current limit:** about 1.24 A nominal, set by R509 (100k). This covers both the 3.3 V supply and anything drawn from `+5V_FUSED`. The buck's 3 A rating is headroom.
-- **Overvoltage:** each input is cut off above about 6.2 V.
+- **Overvoltage:** USB is cut off above about 6.2 V, and `+5V_EXT` above about 6.5 V (6.2 V on v1.0).
 - `+5V_FUSED` is protected by the mux's electronic current limit; there is no physical fuse.
 
 ## LEDs
@@ -57,8 +61,8 @@ USB-C VBUS ----> TPS2121 ----> +5V_FUSED ----> TPSM82903 ----> +3V3
 |---|---|
 | Blue | Activity, on IO02. **Active low:** lit when IO02 is low |
 | Green | Running from USB |
-| Orange | Running from external 5 V |
-| Red (back) | External 5 V polarity is reversed (see [known issues](#known-issues)) |
+| Orange (front) | Running from external 5 V |
+| Orange (back) | External 5 V polarity is reversed (see [known issues](#known-issues)) |
 
 The LEDs are dim by design.
 
@@ -75,23 +79,49 @@ To force download mode, for example on a blank board or if firmware has stopped 
 ## Design notes
 
 - **Layers:** top signal, In1 ground, In2 signal and ground, In3 ground, In4 power (+3V3 and VBUS), bottom signal and power.
-- **Antenna:** copper is kept clear on all layers in an area of about 5 x 3 mm, following the manufacturer's layout. The matching network is a 0R link (R411), with two unpopulated positions (C406, C407) for tuning.
-- **3.3 V setting:** 26.1k on the buck's S-CONF pin with VSET left open selects a fixed 3.3 V output.
+- **Antenna:** copper is kept clear on all layers in an area of about 5 x 3 mm, following the manufacturer's layout. The matching network is not fitted: R411 is a copper bridge between its pads, and C406 and C407 are empty. To tune the antenna, cut the bridge and fit parts in all three positions.
+- **3.3 V setting:** R510 (100k) over R511 + R512 (26.1k + 5.1k in series) sets the buck's output to 3.36 V. A bad joint at R510 or the buck's FB pin can raise the output well above 3.3 V, so measure `+3V3` on a new board before connecting anything to it. C515 (4.7 nF) gives about 2.4 ms of soft start.
 - **Reverse polarity:** a Schottky diode (D506) in the mux's ground connection blocks current through the mux if external 5 V is reversed.
-- **Few unique parts:** resistor values are limited to 0R, 33R, 470R, 5.1k, 26.1k and 100k to reduce assembly cost.
+- **Surge protection:** D501-D505 are all the DOWO PESD12VV1BL (LCSC C29779757), a 12 V bidirectional TVS that clamps at 21 V maximum, below the mux's 24 V limit. Order by LCSC number: Nexperia's part of the same name clamps at 38 V.
+- **Few unique parts:** resistor values are limited to 33R, 470R, 5.1k, 26.1k and 100k to reduce assembly cost.
 
 ## Known issues
 
-- **Reversed external 5 V:** D505 is a unidirectional TVS, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED from lighting. Found by analysis, not bench-tested.
+These affect v1.0, the boards ordered in June 2026. They have no revision marking.
 
-### Planned for the next revision
+- **Reversed external 5 V:** D505 is a unidirectional TVS on these boards, so it conducts if `+5V_EXT` is reversed. That shorts the supply and may keep the red LED (orange from v2.0) from lighting. Found by analysis, not bench-tested. Fixed in v2.0.
+- **No fixed USB priority:** with USB and external 5 V both connected, the mux picks the higher voltage instead of always using USB. Found by analysis, not bench-tested. Changed in v2.0.
 
-- [ ] Replace D505 with a bidirectional TVS
-- [ ] Change the Boot and Reset buttons from side-press to top-press
+### v1.0 pinout
+
+These header pins are different on v1.0. All others are the same. A v1.0 board works with hardware made for v2.0 if the firmware uses the v1.0 GPIO numbers and the hardware does not need the SPI pins.
+
+| Pin | v1.0 | v2.0 |
+|---|---|---|
+| 3 | IO01 | IO09 |
+| 4 | IO03 | IO10 |
+| 5 | IO10 | IO11 |
+| 7 | IO14 | IO13 |
+| 10 | IO07 | IO14 |
+| 15 | IO09 | IO01 |
+| 16 | IO11 | IO03 |
+| 17 | IO13 | IO07 |
+
+### Next revision (v2.0)
+
+Marked `v2.0` on the back, next to the copyright date. Not built yet. An intermediate v1.1 was never built; its changes are included here. The files in `jlcpcb/production_files/` are still v1.1 and must be regenerated before ordering.
+
+**When ordering:** select vias that are **filled and capped** (epoxy filled, plated over). The board has vias in component pads, and unfilled vias there can draw solder away from the joints.
+
+- [x] Move the fast SPI pins to the outer left header row
+- [x] Replace D505 with a bidirectional TVS, and use the same part for D501-D505
+- [x] Change the Boot and Reset buttons from side-press to top-press (Omron B3U-1000P, same footprint)
+- [x] Give USB priority over external 5 V: R506 to 26.1k, R507 to 33R, R508 to 5.1k
 
 ### To verify
 
-- [ ] Which input the mux selects when USB and external 5 V are both connected. USB priority is intended.
+- [ ] USB priority on the first v2.0 board: with USB connected and about 5.3 V on `+5V_EXT`, the green LED should stay lit.
+- [ ] Whether unplugging USB while external 5 V is connected resets the ESP32.
 
 ## Files
 

@@ -1,9 +1,14 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "7a004616-8185-41fc-bccb-03da7ea75737")
 	(paper "A4")
+	(title_block
+		(title "ESP32-S3 D1 Pico")
+		(date "2026-12-26")
+		(rev "2.0")
+	)
 	(lib_symbols
 		(symbol "PersonalSchematicSymbolLibrary:ESP32-S3_D1_Pico"
 			(pin_names
@@ -12,8 +17,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -23,6 +32,8 @@
 			)
 			(property "Value" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -31,34 +42,42 @@
 			)
 			(property "Footprint" "Personal_FootprintLibrary:ESP32-S3_D1_Pico"
 				(at 0 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 					(justify left bottom)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_locked" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -87,7 +106,7 @@
 				(pin bidirectional line
 					(at -2.54 -5.08 0)
 					(length 2.54)
-					(name "IO01"
+					(name "IO09"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -101,11 +120,12 @@
 							)
 						)
 					)
+					(alternate "FSPI_{HD}" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -2.54 -7.62 0)
 					(length 2.54)
-					(name "IO03"
+					(name "IO10"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -119,11 +139,12 @@
 							)
 						)
 					)
+					(alternate "~{FSPI_{CS0}}" output line)
 				)
 				(pin bidirectional line
 					(at -2.54 -10.16 0)
 					(length 2.54)
-					(name "IO10"
+					(name "IO11"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -137,7 +158,8 @@
 							)
 						)
 					)
-					(alternate "~{FSPI_{CS0}}" output line)
+					(alternate "FSPI_{D}" bidirectional line)
+					(alternate "FSPI_{MOSI}" output line)
 				)
 				(pin bidirectional line
 					(at -2.54 -12.7 0)
@@ -161,7 +183,7 @@
 				(pin bidirectional line
 					(at -2.54 -15.24 0)
 					(length 2.54)
-					(name "IO14"
+					(name "IO13"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -175,7 +197,8 @@
 							)
 						)
 					)
-					(alternate "FSPI_{WP}" bidirectional line)
+					(alternate "FSPI_{MISO}" input line)
+					(alternate "FSPI_{Q}" bidirectional line)
 				)
 				(pin passive line
 					(at -2.54 -17.78 0)
@@ -218,7 +241,7 @@
 				(pin bidirectional line
 					(at -2.54 -22.86 0)
 					(length 2.54)
-					(name "IO07"
+					(name "IO14"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -232,6 +255,7 @@
 							)
 						)
 					)
+					(alternate "FSPI_{WP}" bidirectional line)
 				)
 				(pin input line
 					(at 17.78 0 180)
@@ -308,7 +332,7 @@
 				(pin bidirectional line
 					(at 17.78 -10.16 180)
 					(length 2.54)
-					(name "IO09"
+					(name "IO01"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -322,12 +346,11 @@
 							)
 						)
 					)
-					(alternate "FSPI_{HD}" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 17.78 -12.7 180)
 					(length 2.54)
-					(name "IO11"
+					(name "IO03"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -341,13 +364,11 @@
 							)
 						)
 					)
-					(alternate "FSPI_{D}" bidirectional line)
-					(alternate "FSPI_{MOSI}" output line)
 				)
 				(pin bidirectional line
 					(at 17.78 -15.24 180)
 					(length 2.54)
-					(name "IO13"
+					(name "IO07"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -361,8 +382,6 @@
 							)
 						)
 					)
-					(alternate "FSPI_{MISO}" input line)
-					(alternate "FSPI_{Q}" bidirectional line)
 				)
 				(pin passive line
 					(at 17.78 -17.78 180)
@@ -403,7 +422,7 @@
 				(pin bidirectional line
 					(at 17.78 -22.86 180)
 					(length 2.54)
-					(name "I005"
+					(name "IO05"
 						(effects
 							(font
 								(size 0.889 0.889)
@@ -2706,7 +2725,7 @@
 		)
 		(uuid "132cab4c-7b62-4187-8926-70db5d239f47")
 	)
-	(hierarchical_label "IO03"
+	(hierarchical_label "IO10"
 		(shape bidirectional)
 		(at 114.3 137.16 180)
 		(effects
@@ -2772,7 +2791,7 @@
 		)
 		(uuid "4af3552a-1318-495f-8e8a-496cccf4a650")
 	)
-	(hierarchical_label "IO11"
+	(hierarchical_label "IO03"
 		(shape bidirectional)
 		(at 139.7 142.24 0)
 		(effects
@@ -2816,7 +2835,7 @@
 		)
 		(uuid "64f6dff4-9ee5-4b78-b890-412445961760")
 	)
-	(hierarchical_label "IO09"
+	(hierarchical_label "IO01"
 		(shape bidirectional)
 		(at 139.7 139.7 0)
 		(effects
@@ -2838,7 +2857,7 @@
 		)
 		(uuid "8ae6aa2c-a286-4842-bbb8-9bee6b050ff1")
 	)
-	(hierarchical_label "IO14"
+	(hierarchical_label "IO13"
 		(shape bidirectional)
 		(at 114.3 144.78 180)
 		(effects
@@ -2937,7 +2956,7 @@
 		)
 		(uuid "bb5207ab-2e15-47ee-87f5-356db9ad5079")
 	)
-	(hierarchical_label "IO07"
+	(hierarchical_label "IO14"
 		(shape bidirectional)
 		(at 114.3 152.4 180)
 		(effects
@@ -3003,7 +3022,7 @@
 		)
 		(uuid "d9aff1cb-257e-49c0-9b15-1972473d4b6e")
 	)
-	(hierarchical_label "IO10"
+	(hierarchical_label "IO11"
 		(shape bidirectional)
 		(at 114.3 139.7 180)
 		(effects
@@ -3036,7 +3055,7 @@
 		)
 		(uuid "e6076218-15df-4add-ae06-0a1ee9318e4c")
 	)
-	(hierarchical_label "IO13"
+	(hierarchical_label "IO07"
 		(shape bidirectional)
 		(at 139.7 144.78 0)
 		(effects
@@ -3058,7 +3077,7 @@
 		)
 		(uuid "f3df003c-a700-4275-8d4e-cc88b9434db9")
 	)
-	(hierarchical_label "IO01"
+	(hierarchical_label "IO09"
 		(shape bidirectional)
 		(at 114.3 134.62 180)
 		(effects
@@ -3073,22 +3092,28 @@
 		(lib_id "PersonalSchematicSymbolLibrary:ESP32-S3_D1_Pico")
 		(at 167.64 129.54 0)
 		(unit 2)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31fde5c5-62d8-4869-a9db-2af96a50a487")
 		(property "Reference" "U201"
-			(at 175.26 124.46 0)
+			(at 175.26 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" ""
 			(at 175.26 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3097,48 +3122,58 @@
 		)
 		(property "Footprint" "Personal_FootprintLibrary:ESP32-S3_D1_Pico"
 			(at 167.64 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 167.64 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Device" ""
 			(at 167.64 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Type" ""
 			(at 167.64 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "15"
@@ -3274,22 +3309,28 @@
 		(lib_id "PersonalSchematicSymbolLibrary:ESP32-S3_D1_Pico")
 		(at 119.38 129.54 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb829ae6-dabb-46de-8d8e-367b8254e812")
 		(property "Reference" "U201"
-			(at 127 124.46 0)
+			(at 127 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" ""
 			(at 127 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3298,48 +3339,58 @@
 		)
 		(property "Footprint" "Personal_FootprintLibrary:ESP32-S3_D1_Pico"
 			(at 119.38 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Device" ""
 			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Type" ""
 			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "15"
@@ -3483,11 +3534,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "26da78bb-39c7-4511-ab46-7add0d07246a")
 		(property "Sheetname" "ESP32-S3-PICO-1"
 			(at 101.6 73.025 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3497,6 +3550,8 @@
 		)
 		(property "Sheetfile" "ESP32-S3-PICO-1.kicad_sch"
 			(at 193.04 73.025 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3884,11 +3939,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "b1c0fbec-c353-4876-8581-5630c7ea9084")
 		(property "Sheetname" "User Interface"
 			(at 154.94 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3898,6 +3955,8 @@
 		)
 		(property "Sheetfile" "User_Interface.kicad_sch"
 			(at 231.14 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3995,11 +4054,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "b54ccb04-8c3a-4aa7-9b86-fdcd04cea18a")
 		(property "Sheetname" "USB_Power_Interface"
 			(at 63.5 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4009,6 +4070,8 @@
 		)
 		(property "Sheetfile" "USB_Power_Interface.kicad_sch"
 			(at 139.7 29.845 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
